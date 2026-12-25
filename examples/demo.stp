@@ -1,0 +1,18 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('Synthetic point inspection example'),'2;1');
+FILE_NAME('demo.stp','2026-01-01T00:00:00',('Demo'),('Demo'),'','','');
+FILE_SCHEMA(('AUTOMOTIVE_DESIGN'));
+ENDSEC;
+DATA;
+#1=CARTESIAN_POINT('',(0.,0.,0.));
+#2=CARTESIAN_POINT('',(40.,0.,0.));
+#3=CARTESIAN_POINT('',(40.,30.,0.));
+#4=CARTESIAN_POINT('',(0.,30.,0.));
+#5=CARTESIAN_POINT('',(0.,0.,20.));
+#6=CARTESIAN_POINT('',(40.,0.,20.));
+#7=CARTESIAN_POINT('',(40.,30.,20.));
+#8=CARTESIAN_POINT('',(0.,30.,20.));
+#9=CARTESIAN_POINT('',(20.,15.,30.));
+ENDSEC;
+END-ISO-10303-21;
