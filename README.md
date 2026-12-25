@@ -31,3 +31,7 @@ A browser-based point-inspection tool with adjustable orbit and coordinate expor
 - [Torque & Angle Analytics](https://github.com/faresnov/torque-angle-analytics) — Measurement data analysis
 
 [All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/step-point-viewer/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
+
+## Faresnov Engineering ecosystem
+
+Part of [Faresnov Engineering](https://faresnov.com/engineering). This viewer supports geometric exploration, while [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) handles manufacturing analytics. Neither is a certified acceptance or release tool. See the [software hub](https://faresnov.com/engineering) for related tools and documentation.
