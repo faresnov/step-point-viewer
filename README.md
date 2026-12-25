@@ -1,5 +1,7 @@
 # STEP Point Viewer
 
+**Inspect STEP Cartesian points in a browser, offline.** [Try the live point viewer](https://faresnov.com/open-source/step-viewer). Limited to explicit Cartesian points, not complete CAD geometry.
+
 [![Automated release](https://github.com/faresnov/step-point-viewer/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/step-point-viewer/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/step-point-viewer?include_prereleases)](https://github.com/faresnov/step-point-viewer/releases)
 
 A lightweight, independent browser tool for inspecting explicit 3D Cartesian points in ASCII STEP Part 21 text. Drag to orbit, choose a local file, and review point count and axis-aligned coordinate bounds. The input never leaves the browser.
@@ -22,3 +24,10 @@ A browser-based point-inspection tool with adjustable orbit and coordinate expor
 - [Engineering tutorial & reference](docs/ENGINEERING_GUIDE.md)
 - [Changelog](CHANGELOG.md)
 - [Contribution guide](CONTRIBUTING.md)
+
+## Explore related projects
+
+- [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) — Local-first manufacturing analytics
+- [Torque & Angle Analytics](https://github.com/faresnov/torque-angle-analytics) — Measurement data analysis
+
+[All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/step-point-viewer/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
